@@ -1,0 +1,1 @@
+# Brand integration adapters package

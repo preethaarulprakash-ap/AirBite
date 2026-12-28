@@ -1,0 +1,889 @@
+{
+  "users": [
+    {
+      "id": "usr_passenger_1",
+      "role": "passenger",
+      "name": "Ananya Sharma",
+      "email": "passenger@airbite.demo",
+      "password_hash": "d8a266eb5abb96ae4a042557d7252e25$a9c0c4b9e14fc08cc08987f6c64ae0cc85f86523ab9c4091214f3e997e525a0e",
+      "preferred_language": "en",
+      "airport": "MAA - Chennai International Airport",
+      "terminal": "T1",
+      "gate": "G12",
+      "boarding_time": "2026-12-28T16:30",
+      "budget": 350,
+      "veg_preference": "all",
+      "dietary_requirements": [],
+      "preferred_cuisines": [
+        "South Indian",
+        "Continental",
+        "Sandwiches"
+      ],
+      "created_at": "2026-12-28T07:50:42.552888+00:00",
+      "updated_at": "2026-12-28T08:06:33.466821+00:00"
+    },
+    {
+      "id": "usr_passenger_2",
+      "role": "passenger",
+      "name": "Karthik Rajan",
+      "email": "karthik@airbite.demo",
+      "password_hash": "072be8798d66811b00f3b8657c329c66$57cd698d2f3d394116c0b87a56e9a913d21cbedaeedeb799b38e53d4e03e3e67",
+      "preferred_language": "ta",
+      "airport": "MAA - Chennai International Airport",
+      "terminal": "T1",
+      "gate": "G14",
+      "boarding_time": "2026-12-28T16:45",
+      "budget": 300,
+      "veg_preference": "veg",
+      "dietary_requirements": [
+        "no_dairy"
+      ],
+      "preferred_cuisines": [
+        "South Indian",
+        "Fast Food"
+      ],
+      "created_at": "2026-12-28T07:50:42.552888+00:00",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "usr_passenger_3",
+      "role": "passenger",
+      "name": "Rohan Verma",
+      "email": "rohan@airbite.demo",
+      "password_hash": "9e7370c45ea186b2b2a9d458090a3bcc$54f9ef49c2d5e1b0166e6dcfa8088a863ab1144adc777d9f09970492c461c5b9",
+      "preferred_language": "hi",
+      "airport": "MAA - Chennai International Airport",
+      "terminal": "T4",
+      "gate": "G04",
+      "boarding_time": "2026-12-28T17:15",
+      "budget": 450,
+      "veg_preference": "all",
+      "dietary_requirements": [],
+      "preferred_cuisines": [
+        "North Indian",
+        "Pizza",
+        "Coffee & Bakery"
+      ],
+      "created_at": "2026-12-28T07:50:42.552888+00:00",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "usr_owner_1",
+      "role": "owner",
+      "name": "Meenakshi Sundaram",
+      "email": "owner@airbite.demo",
+      "password_hash": "dd359dcfc45586a6a169ad86379f2d25$6f8722e7448a45b12879616310153d9ed937420b75ffa23d913fca0cefefe3fc",
+      "preferred_language": "en",
+      "restaurant_id": "rest_saravana",
+      "created_at": "2026-12-28T07:50:42.552888+00:00",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "usr_owner_2",
+      "role": "owner",
+      "name": "Vikram Nair",
+      "email": "bistro.owner@airbite.demo",
+      "password_hash": "11f7f5dcddc331fd4ff82637fdf16cf8$30b4236544bf241c11c6ef37e5d87d79fc66782c8652959d7926b730082f5112",
+      "preferred_language": "en",
+      "restaurant_id": "rest_airside_cafe",
+      "created_at": "2026-12-28T07:50:42.552888+00:00",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest_subway_maa",
+      "owner_id": null,
+      "name": "Subway",
+      "brand_key": "subway",
+      "category_type": "international_brand",
+      "data_source": "demo_data",
+      "source_label": "Demo Catalogue (Official API Not Configured)",
+      "last_synced_at": "2026-12-28T07:50:42.552888+00:00",
+      "airport": "MAA - Chennai International Airport",
+      "terminal": "T1",
+      "shop_location": "Level 2, Security Hold Area, Near Gate 11",
+      "address": "Chennai International Airport, Terminal 1, Meenambakkam, Chennai, Tamil Nadu 600027",
+      "latitude": 12.9941,
+      "longitude": 80.1709,
+      "contact_phone": "+91 44 2256 0101",
+      "cuisine_type": "Sandwiches & Salads",
+      "opening_hours": "05:00 - 23:30",
+      "status": "open",
+      "rating": 4.2,
+      "description": "Customisable submarine sandwiches, crisp salads, and wraps ideal for a quick pre-boarding meal.",
+      "logo_url": "https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1553909489-cd47e0907980?auto=format&fit=crop&w=900&q=80",
+      "menu_categories": [
+        "Signature Subs",
+        "Salads & Wraps",
+        "Beverages & Combos"
+      ],
+      "created_at": "2026-12-28T07:50:42.552888+00:00",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "rest_kfc_maa",
+      "owner_id": null,
+      "name": "KFC",
+      "brand_key": "kfc",
+      "category_type": "international_brand",
+      "data_source": "demo_data",
+      "source_label": "Demo Catalogue (Official API Not Configured)",
+      "last_synced_at": "2026-12-28T07:50:42.552888+00:00",
+      "airport": "MAA - Chennai International Airport",
+      "terminal": "T1",
+      "shop_location": "Level 2, Food Court Zone B, Near Gate 15",
+      "address": "Chennai International Airport, Terminal 1, Meenambakkam, Chennai, Tamil Nadu 600027",
+      "latitude": 12.9944,
+      "longitude": 80.1712,
+      "contact_phone": "+91 44 2256 0102",
+      "cuisine_type": "Fried Chicken & Burgers",
+      "opening_hours": "06:00 - 23:00",
+      "status": "open",
+      "rating": 4.1,
+      "description": "Classic crispy chicken burgers, rice bowls, and sharing buckets near domestic departure gates.",
+      "logo_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1513639776629-7b61b0ac49cb?auto=format&fit=crop&w=900&q=80",
+      "menu_categories": [
+        "Burgers & Rolls",
+        "Rice Bowls",
+        "Snacks & Sides",
+        "Meal Buckets"
+      ],
+      "created_at": "2026-12-28T07:50:42.552888+00:00",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "rest_dominos_maa",
+      "owner_id": null,
+      "name": "Domino's Pizza",
+      "brand_key": "dominos",
+      "category_type": "international_brand",
+      "data_source": "demo_data",
+      "source_label": "Demo Catalogue (Official API Not Configured)",
+      "last_synced_at": "2026-12-28T07:50:42.552888+00:00",
+      "airport": "MAA - Chennai International Airport",
+      "terminal": "T4",
+      "shop_location": "Departure Concourse, Near Gate 03",
+      "address": "Chennai International Airport, Terminal 4, Meenambakkam, Chennai, Tamil Nadu 600027",
+      "latitude": 12.9929,
+      "longitude": 80.1684,
+      "contact_phone": "+91 44 2256 0103",
+      "cuisine_type": "Pizza & Italian",
+      "opening_hours": "07:00 - 23:30",
+      "status": "open",
+      "rating": 4.0,
+      "description": "Freshly baked personal pizzas, garlic breadsticks, and sharing combos for solo flyers or Meal Mates.",
+      "logo_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+      "menu_categories": [
+        "Classic Pizzas",
+        "Sides & Breads",
+        "Beverages"
+      ],
+      "created_at": "2026-12-28T07:50:42.552888+00:00",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "rest_mcdonalds_blr",
+      "owner_id": null,
+      "name": "McDonald's",
+      "brand_key": "mcdonalds",
+      "category_type": "international_brand",
+      "data_source": "demo_data",
+      "source_label": "Demo Catalogue (Official API Not Configured)",
+      "last_synced_at": "2026-12-28T07:50:42.552888+00:00",
+      "airport": "BLR - Kempegowda International Airport",
+      "terminal": "T1",
+      "shop_location": "Plaza Level, Domestic Departures, Gate 18",
+      "address": "Kempegowda International Airport, Terminal 1, Devanahalli, Bengaluru, Karnataka 560300",
+      "latitude": 13.1986,
+      "longitude": 77.7066,
+      "contact_phone": "+91 80 6678 1104",
+      "cuisine_type": "Burgers & Fast Food",
+      "opening_hours": "00:00 - 23:59",
+      "status": "open",
+      "rating": 4.3,
+      "description": "24-hour airport staple with value burgers, fries, and McCafé espresso drinks.",
+      "logo_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+      "menu_categories": [
+        "Value Burgers",
+        "Meals & Fries",
+        "McCafé Beverages"
+      ],
+      "created_at": "2026-12-28T07:50:42.552888+00:00",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "rest_burgerking_del",
+      "owner_id": null,
+      "name": "Burger King",
+      "brand_key": "burger_king",
+      "category_type": "international_brand",
+      "data_source": "demo_data",
+      "source_label": "Demo Catalogue (Official API Not Configured)",
+      "last_synced_at": "2026-12-28T07:50:42.552888+00:00",
+      "airport": "DEL - Indira Gandhi International Airport",
+      "terminal": "T3",
+      "shop_location": "Level 2, Domestic Food Court, Pier B",
+      "address": "Indira Gandhi International Airport, Terminal 3, New Delhi 110037",
+      "latitude": 28.5562,
+      "longitude": 77.1,
+      "contact_phone": "+91 11 4719 2200",
+      "cuisine_type": "Burgers & American",
+      "opening_hours": "05:00 - 23:59",
+      "status": "open",
+      "rating": 4.1,
+      "description": "Flame-grilled Whoppers, crispy veg burgers, and quick combo meals inside Terminal 3.",
+      "logo_url": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=900&q=80",
+      "menu_categories": [
+        "Whoppers",
+        "Crispy Burgers",
+        "Sides & Shakes"
+      ],
+      "created_at": "2026-12-28T07:50:42.552888+00:00",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "rest_saravana",
+      "owner_id": "usr_owner_1",
+      "name": "Madras Filter & Tiffin",
+      "brand_key": null,
+      "category_type": "airport_local",
+      "data_source": "owner_update",
+      "source_label": "Owner-Managed Live Menu",
+      "last_synced_at": "2026-12-28T07:50:42.552888+00:00",
+      "airport": "MAA - Chennai International Airport",
+      "terminal": "T1",
+      "shop_location": "Level 2, Departure Concourse, Shop D-14, Near Gate 12",
+      "address": "Chennai International Airport, Terminal 1, Meenambakkam, Chennai, Tamil Nadu 600027",
+      "latitude": 12.9942,
+      "longitude": 80.171,
+      "contact_phone": "+91 98401 44512",
+      "cuisine_type": "South Indian",
+      "opening_hours": "04:30 - 22:30",
+      "status": "open",
+      "rating": 4.6,
+      "description": "Authentic Chennai tiffin dishes — steaming idli, crisp ghee roast dosa, pongal, and brass-tumbler filter coffee served fast for travellers.",
+      "logo_url": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=900&q=80",
+      "menu_categories": [
+        "Tiffin Classics",
+        "Quick Rice Bowls",
+        "Filter Coffee & Drinks"
+      ],
+      "created_at": "2026-12-28T07:50:42.552888+00:00",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "rest_airside_cafe",
+      "owner_id": "usr_owner_2",
+      "name": "The Airside Bakery & Brew",
+      "brand_key": null,
+      "category_type": "airport_local",
+      "data_source": "owner_update",
+      "source_label": "Owner-Managed Live Menu",
+      "last_synced_at": "2026-12-28T07:50:42.552888+00:00",
+      "airport": "MAA - Chennai International Airport",
+      "terminal": "T4",
+      "shop_location": "Gate 05 Promenade, First Floor",
+      "address": "Chennai International Airport, Terminal 4, Meenambakkam, Chennai, Tamil Nadu 600027",
+      "latitude": 12.9931,
+      "longitude": 80.1687,
+      "contact_phone": "+91 98402 88901",
+      "cuisine_type": "Coffee & Bakery",
+      "opening_hours": "05:00 - 23:00",
+      "status": "open",
+      "rating": 4.5,
+      "description": "Artisanal croissants, toasted paninis, dairy-free oat lattes, and grab-and-go boxes near Gate 05.",
+      "logo_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+      "menu_categories": [
+        "Fresh Bakery",
+        "Artisan Sandwiches",
+        "Coffee & Cold Brew"
+      ],
+      "created_at": "2026-12-28T07:50:42.552888+00:00",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    }
+  ],
+  "menu_items": [
+    {
+      "id": "itm_sub_1",
+      "restaurant_id": "rest_subway_maa",
+      "name": "Veggie Delite 6-inch Sub",
+      "category": "Signature Subs",
+      "description": "Fresh lettuce, tomatoes, cucumbers, olives, and capsicum on freshly baked bread.",
+      "price": 199,
+      "is_veg": true,
+      "dietary_labels": [
+        "no_dairy"
+      ],
+      "availability": "available",
+      "spicy_level": "mild",
+      "prep_time_minutes": 6,
+      "image_url": "https://images.unsplash.com/photo-1553909489-cd47e0907980?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_sub_2",
+      "restaurant_id": "rest_subway_maa",
+      "name": "Paneer Tikka 6-inch Sub",
+      "category": "Signature Subs",
+      "description": "Spiced cottage cheese cubes toasted with signature mint mayo and crisp veggies.",
+      "price": 249,
+      "is_veg": true,
+      "dietary_labels": [
+        "high_protein"
+      ],
+      "availability": "available",
+      "spicy_level": "medium",
+      "prep_time_minutes": 7,
+      "image_url": "https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_sub_3",
+      "restaurant_id": "rest_subway_maa",
+      "name": "Roasted Chicken Teriyaki Sub",
+      "category": "Signature Subs",
+      "description": "Tender chicken strips glazed in sweet-savory teriyaki sauce on toasted multigrain.",
+      "price": 289,
+      "is_veg": false,
+      "dietary_labels": [
+        "high_protein",
+        "no_dairy"
+      ],
+      "availability": "available",
+      "spicy_level": "mild",
+      "prep_time_minutes": 8,
+      "image_url": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_sub_4",
+      "restaurant_id": "rest_subway_maa",
+      "name": "Aloo Patty Salad Bowl",
+      "category": "Salads & Wraps",
+      "description": "Crisp garden salad topped with spiced potato patty and tangy mustard dressing.",
+      "price": 179,
+      "is_veg": true,
+      "dietary_labels": [
+        "no_dairy"
+      ],
+      "availability": "available",
+      "spicy_level": "medium",
+      "prep_time_minutes": 5,
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_sub_5",
+      "restaurant_id": "rest_subway_maa",
+      "name": "Lemon Iced Tea (350ml)",
+      "category": "Beverages & Combos",
+      "description": "Chilled citrus iced tea for a refreshing boarding wait.",
+      "price": 95,
+      "is_veg": true,
+      "dietary_labels": [
+        "vegan",
+        "no_dairy",
+        "gluten_free"
+      ],
+      "availability": "available",
+      "spicy_level": "mild",
+      "prep_time_minutes": 2,
+      "image_url": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_kfc_1",
+      "restaurant_id": "rest_kfc_maa",
+      "name": "Classic Zinger Burger",
+      "category": "Burgers & Rolls",
+      "description": "Signature spicy crispy chicken fillet with lettuce and mayo in a sesame bun.",
+      "price": 219,
+      "is_veg": false,
+      "dietary_labels": [
+        "high_protein"
+      ],
+      "availability": "available",
+      "spicy_level": "spicy",
+      "prep_time_minutes": 8,
+      "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_kfc_2",
+      "restaurant_id": "rest_kfc_maa",
+      "name": "Veg Krisper Burger",
+      "category": "Burgers & Rolls",
+      "description": "Crunchy herb-spiced veg patty with tangy burger sauce.",
+      "price": 139,
+      "is_veg": true,
+      "dietary_labels": [],
+      "availability": "available",
+      "spicy_level": "mild",
+      "prep_time_minutes": 6,
+      "image_url": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_kfc_3",
+      "restaurant_id": "rest_kfc_maa",
+      "name": "Popcorn Chicken Rice Bowl",
+      "category": "Rice Bowls",
+      "description": "Flavourful seasoned rice with crispy popcorn chicken and spicy gravy.",
+      "price": 199,
+      "is_veg": false,
+      "dietary_labels": [
+        "high_protein"
+      ],
+      "availability": "available",
+      "spicy_level": "spicy",
+      "prep_time_minutes": 7,
+      "image_url": "https://images.unsplash.com/photo-1513639776629-7b61b0ac49cb?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_kfc_4",
+      "restaurant_id": "rest_kfc_maa",
+      "name": "Medium Fries",
+      "category": "Snacks & Sides",
+      "description": "Golden salted fries served hot.",
+      "price": 119,
+      "is_veg": true,
+      "dietary_labels": [
+        "vegan",
+        "no_dairy"
+      ],
+      "availability": "sold_out",
+      "spicy_level": "mild",
+      "prep_time_minutes": 4,
+      "image_url": "https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_kfc_5",
+      "restaurant_id": "rest_kfc_maa",
+      "name": "Buddy Meal for Two (2 Burgers + 2 Drinks)",
+      "category": "Meal Buckets",
+      "description": "Two classic burgers paired with two chilled beverages — great for Meal Mates.",
+      "price": 389,
+      "is_veg": false,
+      "dietary_labels": [],
+      "availability": "available",
+      "spicy_level": "medium",
+      "prep_time_minutes": 10,
+      "image_url": "https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_dom_1",
+      "restaurant_id": "rest_dominos_maa",
+      "name": "Margherita Regular Pizza",
+      "category": "Classic Pizzas",
+      "description": "Classic cheese and tangy tomato sauce on hand-tossed crust.",
+      "price": 169,
+      "is_veg": true,
+      "dietary_labels": [],
+      "availability": "available",
+      "spicy_level": "mild",
+      "prep_time_minutes": 14,
+      "image_url": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_dom_2",
+      "restaurant_id": "rest_dominos_maa",
+      "name": "Peppy Paneer Regular Pizza",
+      "category": "Classic Pizzas",
+      "description": "Spicy paneer, crisp capsicum, and red paprika topped with mozzarella.",
+      "price": 279,
+      "is_veg": true,
+      "dietary_labels": [
+        "high_protein"
+      ],
+      "availability": "available",
+      "spicy_level": "spicy",
+      "prep_time_minutes": 15,
+      "image_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_dom_3",
+      "restaurant_id": "rest_dominos_maa",
+      "name": "Garlic Breadsticks",
+      "category": "Sides & Breads",
+      "description": "Oven-baked garlic breadsticks brushed with herb butter.",
+      "price": 129,
+      "is_veg": true,
+      "dietary_labels": [],
+      "availability": "available",
+      "spicy_level": "mild",
+      "prep_time_minutes": 9,
+      "image_url": "https://images.unsplash.com/photo-1619535860434-ba1d8fa12536?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_mcd_1",
+      "restaurant_id": "rest_mcdonalds_blr",
+      "name": "McAloo Tikki Burger",
+      "category": "Value Burgers",
+      "description": "Iconic spiced potato and pea patty with tomato onion mayo.",
+      "price": 99,
+      "is_veg": true,
+      "dietary_labels": [],
+      "availability": "available",
+      "spicy_level": "mild",
+      "prep_time_minutes": 5,
+      "image_url": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_mcd_2",
+      "restaurant_id": "rest_mcdonalds_blr",
+      "name": "McSpicy Chicken Meal",
+      "category": "Meals & Fries",
+      "description": "Fiery fried chicken burger served with regular fries and beverage.",
+      "price": 299,
+      "is_veg": false,
+      "dietary_labels": [
+        "high_protein"
+      ],
+      "availability": "available",
+      "spicy_level": "spicy",
+      "prep_time_minutes": 8,
+      "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_mcd_3",
+      "restaurant_id": "rest_mcdonalds_blr",
+      "name": "McCafé Iced Americano",
+      "category": "McCafé Beverages",
+      "description": "Chilled double-shot Arabica espresso over ice.",
+      "price": 149,
+      "is_veg": true,
+      "dietary_labels": [
+        "vegan",
+        "no_dairy",
+        "gluten_free"
+      ],
+      "availability": "available",
+      "spicy_level": "mild",
+      "prep_time_minutes": 3,
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_bk_1",
+      "restaurant_id": "rest_burgerking_del",
+      "name": "Crispy Veg Burger",
+      "category": "Crispy Burgers",
+      "description": "Signature crispy vegetable patty with creamy mayo and lettuce.",
+      "price": 109,
+      "is_veg": true,
+      "dietary_labels": [],
+      "availability": "available",
+      "spicy_level": "mild",
+      "prep_time_minutes": 6,
+      "image_url": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_bk_2",
+      "restaurant_id": "rest_burgerking_del",
+      "name": "Chicken Whopper",
+      "category": "Whoppers",
+      "description": "Flame-grilled chicken patty with fresh tomatoes, onions, and pickles.",
+      "price": 249,
+      "is_veg": false,
+      "dietary_labels": [
+        "high_protein"
+      ],
+      "availability": "available",
+      "spicy_level": "medium",
+      "prep_time_minutes": 9,
+      "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_sar_1",
+      "restaurant_id": "rest_saravana",
+      "name": "Steamed Idli (2 pcs) with Sambar",
+      "category": "Tiffin Classics",
+      "description": "Soft fermented rice cakes served hot with lentil sambar and coconut chutney.",
+      "price": 110,
+      "is_veg": true,
+      "dietary_labels": [
+        "vegan",
+        "no_dairy",
+        "gluten_free"
+      ],
+      "availability": "available",
+      "spicy_level": "mild",
+      "prep_time_minutes": 4,
+      "image_url": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_sar_2",
+      "restaurant_id": "rest_saravana",
+      "name": "Ghee Roast Masala Dosa",
+      "category": "Tiffin Classics",
+      "description": "Crisp golden crepe roasted in pure ghee, stuffed with spiced potato masala.",
+      "price": 145,
+      "is_veg": true,
+      "dietary_labels": [
+        "gluten_free"
+      ],
+      "availability": "available",
+      "spicy_level": "medium",
+      "prep_time_minutes": 8,
+      "image_url": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_sar_3",
+      "restaurant_id": "rest_saravana",
+      "name": "Spicy Mini Podi Idli",
+      "category": "Tiffin Classics",
+      "description": "Bite-sized idlis tossed in fiery sesame-lentil gun powder.",
+      "price": 130,
+      "is_veg": true,
+      "dietary_labels": [
+        "vegan",
+        "no_dairy",
+        "gluten_free"
+      ],
+      "availability": "available",
+      "spicy_level": "spicy",
+      "prep_time_minutes": 5,
+      "image_url": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_sar_4",
+      "restaurant_id": "rest_saravana",
+      "name": "Lemon Rice & Papad Box",
+      "category": "Quick Rice Bowls",
+      "description": "Tangy South Indian tempered rice ideal for a 15-minute pre-boarding bite.",
+      "price": 140,
+      "is_veg": true,
+      "dietary_labels": [
+        "vegan",
+        "no_dairy"
+      ],
+      "availability": "available",
+      "spicy_level": "medium",
+      "prep_time_minutes": 4,
+      "image_url": "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_sar_5",
+      "restaurant_id": "rest_saravana",
+      "name": "Madras Brass Filter Coffee",
+      "category": "Filter Coffee & Drinks",
+      "description": "Freshly brewed chicory-blend decoction frothed with warm milk.",
+      "price": 75,
+      "is_veg": true,
+      "dietary_labels": [
+        "gluten_free"
+      ],
+      "availability": "available",
+      "spicy_level": "mild",
+      "prep_time_minutes": 3,
+      "image_url": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_sar_6",
+      "restaurant_id": "rest_saravana",
+      "name": "Curd Rice Bowl",
+      "category": "Quick Rice Bowls",
+      "description": "Cooling yogurt rice tempered with mustard seeds and curry leaves.",
+      "price": 120,
+      "is_veg": true,
+      "dietary_labels": [
+        "gluten_free"
+      ],
+      "availability": "sold_out",
+      "spicy_level": "mild",
+      "prep_time_minutes": 3,
+      "image_url": "https://images.unsplash.com/photo-1516714435131-44d6b64dc6a2?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_air_1",
+      "restaurant_id": "rest_airside_cafe",
+      "name": "Butter Croissant",
+      "category": "Fresh Bakery",
+      "description": "Flaky golden French-style croissant baked fresh every morning.",
+      "price": 125,
+      "is_veg": true,
+      "dietary_labels": [],
+      "availability": "available",
+      "spicy_level": "mild",
+      "prep_time_minutes": 3,
+      "image_url": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_air_2",
+      "restaurant_id": "rest_airside_cafe",
+      "name": "Mediterranean Hummus Panini",
+      "category": "Artisan Sandwiches",
+      "description": "Grilled sourdough filled with roasted peppers, hummus, and olives.",
+      "price": 230,
+      "is_veg": true,
+      "dietary_labels": [
+        "vegan",
+        "no_dairy"
+      ],
+      "availability": "available",
+      "spicy_level": "mild",
+      "prep_time_minutes": 7,
+      "image_url": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "itm_air_3",
+      "restaurant_id": "rest_airside_cafe",
+      "name": "Oat Milk Cold Brew",
+      "category": "Coffee & Cold Brew",
+      "description": "Slow-steeped cold brew poured over creamy barista oat milk.",
+      "price": 165,
+      "is_veg": true,
+      "dietary_labels": [
+        "vegan",
+        "no_dairy",
+        "gluten_free"
+      ],
+      "availability": "available",
+      "spicy_level": "mild",
+      "prep_time_minutes": 3,
+      "image_url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    }
+  ],
+  "price_history": [
+    {
+      "id": "ph_1",
+      "restaurant_id": "rest_saravana",
+      "item_id": "itm_sar_2",
+      "item_name": "Ghee Roast Masala Dosa",
+      "old_price": 135,
+      "new_price": 145,
+      "changed_by": "usr_owner_1",
+      "changed_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "id": "ph_2",
+      "restaurant_id": "rest_airside_cafe",
+      "item_id": "itm_air_2",
+      "item_name": "Mediterranean Hummus Panini",
+      "old_price": 220,
+      "new_price": 230,
+      "changed_by": "usr_owner_2",
+      "changed_at": "2026-12-28T07:50:42.552888+00:00"
+    }
+  ],
+  "menu_updates": [
+    {
+      "id": "upd_1",
+      "restaurant_id": "rest_saravana",
+      "restaurant_name": "Madras Filter & Tiffin",
+      "summary": "Curd Rice Bowl marked as Sold Out; Ghee Roast Masala Dosa available now.",
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    }
+  ],
+  "meal_mate_profiles": [
+    {
+      "user_id": "usr_passenger_1",
+      "display_name": "Ananya S.",
+      "bio": "Flying to Bengaluru! Happy to grab coffee or South Indian tiffin before boarding.",
+      "budget": 350,
+      "veg_preference": "all",
+      "preferred_cuisines": [
+        "South Indian",
+        "Continental",
+        "Sandwiches"
+      ],
+      "preferred_language": "en",
+      "airport": "MAA - Chennai International Airport",
+      "terminal": "T1",
+      "available_time": "Next 45 minutes",
+      "is_active": true,
+      "show_terminal_only": true,
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "user_id": "usr_passenger_2",
+      "display_name": "Karthik R.",
+      "bio": "Looking for someone to share a quick vegetarian tiffin meal near Gate 12-14.",
+      "budget": 300,
+      "veg_preference": "veg",
+      "preferred_cuisines": [
+        "South Indian",
+        "Fast Food"
+      ],
+      "preferred_language": "ta",
+      "airport": "MAA - Chennai International Airport",
+      "terminal": "T1",
+      "available_time": "Next 40 minutes",
+      "is_active": true,
+      "show_terminal_only": true,
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    },
+    {
+      "user_id": "usr_passenger_3",
+      "display_name": "Rohan V.",
+      "bio": "Waiting in Terminal 4 — open to sharing a pizza combo or cold brew.",
+      "budget": 450,
+      "veg_preference": "all",
+      "preferred_cuisines": [
+        "North Indian",
+        "Pizza",
+        "Coffee & Bakery"
+      ],
+      "preferred_language": "hi",
+      "airport": "MAA - Chennai International Airport",
+      "terminal": "T4",
+      "available_time": "Next 60 minutes",
+      "is_active": true,
+      "show_terminal_only": true,
+      "updated_at": "2026-12-28T07:50:42.552888+00:00"
+    }
+  ],
+  "match_requests": [
+    {
+      "id": "mreq_7e8b36746c",
+      "from_user_id": "usr_passenger_1",
+      "from_display_name": "Ananya S.",
+      "to_user_id": "usr_passenger_3",
+      "to_display_name": "Rohan V.",
+      "message": "Would love to grab a bite before boarding!",
+      "status": "pending",
+      "created_at": "2026-12-28T08:05:05.740465+00:00"
+    },
+    {
+      "id": "mreq_46ee92ae98",
+      "from_user_id": "usr_passenger_1",
+      "from_display_name": "Ananya S.",
+      "to_user_id": "usr_passenger_2",
+      "to_display_name": "Karthik R.",
+      "message": "Would love to grab a bite before boarding!",
+      "status": "pending",
+      "created_at": "2026-12-28T08:06:36.817860+00:00"
+    }
+  ],
+  "matches": [],
+  "messages": [],
+  "blocks": [],
+  "reports": []
+}
